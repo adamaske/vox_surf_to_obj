@@ -9,6 +9,7 @@ fid = fopen(output_file, 'w');
 
 if fid == -1
     error('Could not open file for writing: %s', output_file);
+end
 
 % 4. Write Header Comments (Optional, but good practice)
 fprintf(fid, '# OBJ file exported from MATLAB\n');
